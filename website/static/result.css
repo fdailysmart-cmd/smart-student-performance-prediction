@@ -1,0 +1,373 @@
+/* PREMIUM RESULT DASHBOARD */
+
+.result-page {
+    width: 90%;
+    max-width: 1050px;
+    margin: 45px auto;
+}
+
+.result-heading {
+    margin-bottom: 28px;
+}
+
+.result-heading .eyebrow,
+.section-title .eyebrow {
+    color: #2563eb;
+}
+
+.result-heading h1 {
+    color: #123b69;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.result-heading p {
+    color: #64748b;
+}
+
+/* HERO SCORE */
+
+.hero-card {
+    background: linear-gradient(125deg, #102e59, #1769aa, #2563eb);
+    border-radius: 24px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(23, 105, 170, 0.20);
+}
+
+.result-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #bfdbfe;
+    font-weight: bold;
+}
+
+.score-number {
+    font-size: 76px;
+    font-weight: 800;
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.score-number span {
+    font-size: 23px;
+    color: #bfdbfe;
+}
+
+.hero-description {
+    color: #dbeafe;
+    line-height: 1.7;
+}
+
+.performance-tag {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 9px 16px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.17);
+    border: 1px solid rgba(255,255,255,0.3);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* CIRCULAR SCORE */
+
+.score-circle {
+    width: 205px;
+    height: 205px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #60a5fa var(--score),
+        rgba(255,255,255,0.18) var(--score)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.circle-inner {
+    width: 165px;
+    height: 165px;
+    background: #123b69;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-inner strong {
+    font-size: 29px;
+    color: white;
+}
+
+.circle-inner span {
+    font-size: 11px;
+    color: #bfdbfe;
+    margin-top: 7px;
+}
+
+/* PROGRESS */
+
+.progress-card {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #e5edf8;
+    box-shadow: 0 5px 20px rgba(30,64,175,0.05);
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.progress-heading h2 {
+    color: #123b69;
+    font-size: 18px;
+}
+
+.progress-heading strong {
+    color: #2563eb;
+}
+
+.progress-track {
+    width: 100%;
+    height: 13px;
+    border-radius: 20px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1769aa, #60a5fa);
+    border-radius: 20px;
+    animation: grow 1.2s ease-out;
+}
+
+@keyframes grow {
+    from { width: 0; }
+}
+
+.progress-card > p {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* DETAILS */
+
+.result-summary {
+    margin-top: 35px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    color: #123b69;
+    font-size: 24px;
+    margin-top: 7px;
+}
+
+.result-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.result-detail-card {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    border: 1px solid #e5edf8;
+    box-shadow: 0 5px 20px rgba(30,64,175,0.05);
+    transition: transform 0.2s;
+}
+
+.result-detail-card:hover {
+    transform: translateY(-4px);
+}
+
+.detail-icon {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.result-detail-card > span {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.result-detail-card h3 {
+    color: #123b69;
+    font-size: 32px;
+    margin: 12px 0 7px;
+}
+
+.result-detail-card h3 small {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.result-detail-card p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* INSIGHT */
+
+.insight-card {
+    display: flex;
+    gap: 17px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 23px;
+    margin-top: 25px;
+}
+
+.insight-icon {
+    font-size: 27px;
+}
+
+.insight-card h3 {
+    color: #123b69;
+    margin-bottom: 9px;
+}
+
+.insight-card p,
+.insight-card small {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.insight-card small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+/* BUTTONS */
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.back-dashboard-btn,
+.print-btn {
+    border: none;
+    text-decoration: none;
+    padding: 14px 23px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-dashboard-btn {
+    background: #1769aa;
+    color: white;
+}
+
+.print-btn {
+    background: #e8eef8;
+    color: #123b69;
+}
+
+.back-dashboard-btn:hover {
+    background: #123b69;
+}
+
+.print-btn:hover {
+    background: #d4e2f5;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+    .result-page {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .hero-card {
+        padding: 27px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .score-number {
+        font-size: 60px;
+    }
+
+    .score-circle {
+        width: 175px;
+        height: 175px;
+    }
+
+    .circle-inner {
+        width: 140px;
+        height: 140px;
+    }
+
+    .result-details {
+        grid-template-columns: 1fr;
+    }
+
+    .result-heading h1 {
+        font-size: 27px;
+    }
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .back-dashboard-btn,
+    .print-btn {
+        text-align: center;
+        width: 100%;
+    }
+
+    .progress-heading h2 {
+        font-size: 15px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    .topbar nav,
+    .result-actions {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero-card {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .result-page {
+        width: 100%;
+        margin: 15px auto;
+    }
+}
