@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Student Performance Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">SP</div>
+            <div>
+                <h2>SmartPredict</h2>
+                <p>Student Performance System</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="/">Dashboard</a>
+            <a href="#prediction">Prediction</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">ACADEMIC ANALYTICS</p>
+                <h1>Student Performance Dashboard</h1>
+                <p class="subtitle">
+                    Predict student final marks using Machine Learning.
+                    Enter academic details below to generate a prediction.
+                </p>
+            </div>
+
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span class="stat-icon">📊</span>
+                <p>ML Algorithm</p>
+                <h3>Linear Regression</h3>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">👨‍🎓</span>
+                <p>Dataset Size</p>
+                <h3>200 Students</h3>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🎯</span>
+                <p>Prediction Inputs</p>
+                <h3>3 Parameters</h3>
+            </div>
+
+        </section>
+
+        <section class="prediction-section" id="prediction">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">MACHINE LEARNING</p>
+                    <h2>Predict Final Marks</h2>
+                    <p>Enter the student's academic information.</p>
+                </div>
+            </div>
+
+            <div class="form-card">
+
+                <form action="/predict" method="POST">
+
+                    <div class="field">
+                        <label for="attendance">
+                            Attendance Percentage
+                        </label>
+
+                        <input
+                            type="number"
+                            id="attendance"
+                            name="Attendance"
+                            min="0"
+                            max="100"
+                            step="any"
+                            placeholder="Example: 85"
+                            required>
+
+                        <small>Enter attendance between 0 and 100.</small>
+                    </div>
+
+                    <div class="field">
+                        <label for="hours">Daily Study Hours</label>
+
+                        <input
+                            type="number"
+                            id="hours"
+                            name="Study_Hours"
+                            min="0"
+                            max="10"
+                            step="any"
+                            placeholder="Example: 5"
+                            required>
+
+                        <small>Enter study hours between 0 and 10.</small>
+                    </div>
+
+                    <div class="field">
+                        <label for="marks">Previous Examination Marks</label>
+
+                        <input
+                            type="number"
+                            id="marks"
+                            name="Previous_Marks"
+                            min="0"
+                            max="100"
+                            step="any"
+                            placeholder="Example: 75"
+                            required>
+
+                        <small>Enter previous marks between 0 and 100.</small>
+                    </div>
+
+                    <button type="submit" class="predict-btn">
+                        Predict Final Marks →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="info-card" id="about">
+            <h3>About This System</h3>
+            <p>
+                This Smart Student Performance Prediction System
+                uses a trained Linear Regression Machine Learning
+                model to estimate final marks from attendance,
+                study hours and previous examination marks.
+            </p>
+        </section>
+
+        <footer>
+            Smart Student Performance Prediction System
+            <br>
+            BCA Machine Learning Project
+        </footer>
+
+    </main>
+
+</body>
+</html>
